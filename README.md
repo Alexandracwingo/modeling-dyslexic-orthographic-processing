@@ -1,6 +1,6 @@
 # Modeling Dyslexic Reading Errors with a Neural Network
 
-Which kind of letter-level reading error does the most damage to word recognition: swapping letters, dropping them, or confusing similar-looking ones? In people with dyslexia these errors tend to occur together, which makes their separate effects hard to measure. This project simulates each one as adjustable noise on the input to a small neural network and compares the results.
+This project examines the effects of different disruptions on orthographic processing during reading by simulating different common reading disruptions (swapping letters, deleting letters, or simulating letters) that commonly affect people with dyslexia. These errors tend to occur together, which makes their separate effects hard to measure, so this project simulates each error type as adjustable noise on the input to a small neural network and compares the results.
 
 **Main finding:** dropped letters were far more disruptive than swapped or visually confused letters, both to the network's accuracy and to its internal representation of the word.
 
